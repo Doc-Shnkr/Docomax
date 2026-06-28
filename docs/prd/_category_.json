@@ -1,0 +1,5 @@
+{
+  "label": "PRDs",
+  "position": 3,
+  "link": { "type": "generated-index", "description": "Product Requirement Documents, one per feature. Each carries a Status and a changelog. Copy _template.md to start a new one." }
+}

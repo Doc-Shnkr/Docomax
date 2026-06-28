@@ -1,0 +1,5 @@
+{
+  "label": "Products",
+  "position": 2,
+  "link": { "type": "generated-index", "description": "One page per EpikDoc product surface: what it is, who it's for, and the features inside it." }
+}

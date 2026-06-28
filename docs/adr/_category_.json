@@ -1,0 +1,5 @@
+{
+  "label": "ADRs",
+  "position": 4,
+  "link": { "type": "generated-index", "description": "Architecture Decision Records. Numbered, immutable once decided. Supersede rather than rewrite." }
+}

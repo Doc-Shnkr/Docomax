@@ -1,0 +1,41 @@
+/**
+ * EpikDoc KB theme. Brand purple #7C5BF0 (EpikDoc "magic moment" purple).
+ */
+:root {
+  --ifm-color-primary: #6F4FC9;
+  --ifm-color-primary-dark: #5e3fbb;
+  --ifm-color-primary-darker: #583bb0;
+  --ifm-color-primary-darkest: #483091;
+  --ifm-color-primary-light: #8163d6;
+  --ifm-color-primary-lighter: #8d72da;
+  --ifm-color-primary-lightest: #a995e4;
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.08);
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #a995e4;
+  --ifm-color-primary-dark: #8d72da;
+  --ifm-color-primary-darker: #8163d6;
+  --ifm-color-primary-darkest: #6F4FC9;
+  --ifm-color-primary-light: #c0b2ec;
+  --ifm-color-primary-lighter: #ccc0f0;
+  --ifm-color-primary-lightest: #efeafa;
+  --docusaurus-highlighted-code-line-bg: rgba(255, 255, 255, 0.12);
+}
+
+/* Status badges used in PRD/ADR docs */
+.status-badge {
+  display: inline-block;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+.status-draft { background: #fef3c7; color: #92400e; }
+.status-review { background: #dbeafe; color: #1e40af; }
+.status-approved { background: #d1fae5; color: #065f46; }
+.status-shipped { background: #ede9fe; color: #5b21b6; }
+.status-deprecated { background: #fee2e2; color: #991b1b; }
